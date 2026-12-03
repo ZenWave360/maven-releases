@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../asyncapi-parser-kmp/0.6.0/asyncapi-parser-kmp-0.6.0.module",
+    "group": "io.zenwave360.asyncapi",
+    "module": "asyncapi-parser-kmp",
+    "version": "0.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-js-0.6.0.klib",
+          "url": "asyncapi-parser-kmp-js-0.6.0.klib",
+          "size": 96200,
+          "sha512": "5019a5b67d90efd07f1e267e85ef999febfb42af5236c3ab2b22a2dc64fb10e26d91b8a3d8c02d1a2ae81f2a395e5f3791437807ccbbda3b9c4f0a951ca1045d",
+          "sha256": "68fd9371a4f7f1945056e23e22739bc503e4f4e128bf31ceb18de7e1e4cd3be2",
+          "sha1": "1e23f1a40c3531ebd300b4443436e2cf47b54c77",
+          "md5": "bcf105fa3b63b5c76e291ae9bfc6953b"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "io.zenwave360.jsonrefparser",
+          "module": "json-schema-ref-parser-kmp",
+          "version": {
+            "requires": "0.9.22"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-js-0.6.0.klib",
+          "url": "asyncapi-parser-kmp-js-0.6.0.klib",
+          "size": 96200,
+          "sha512": "5019a5b67d90efd07f1e267e85ef999febfb42af5236c3ab2b22a2dc64fb10e26d91b8a3d8c02d1a2ae81f2a395e5f3791437807ccbbda3b9c4f0a951ca1045d",
+          "sha256": "68fd9371a4f7f1945056e23e22739bc503e4f4e128bf31ceb18de7e1e4cd3be2",
+          "sha1": "1e23f1a40c3531ebd300b4443436e2cf47b54c77",
+          "md5": "bcf105fa3b63b5c76e291ae9bfc6953b"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-js-0.6.0-sources.jar",
+          "url": "asyncapi-parser-kmp-js-0.6.0-sources.jar",
+          "size": 15232,
+          "sha512": "f6350d7695a128018c9481bc513075108b730822a9a38f9ec0a6a7480f7091f9d58ef62d88a87fb8c48acb60c04fc6ce5ab4f6ec3f050aa658b78dc34ae4b290",
+          "sha256": "f5b24e86d5570a4ee9976a574539e48314526d3d8a6344600c8e06a088f60e80",
+          "sha1": "09dced2e5d085671ab0c6983f98e97678d6f1b7c",
+          "md5": "004ae870dca269776ad4bfc2e4e52f2f"
+        }
+      ]
+    }
+  ]
+}
