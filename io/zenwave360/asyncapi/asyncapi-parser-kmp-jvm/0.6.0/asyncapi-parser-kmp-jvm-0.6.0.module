@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../asyncapi-parser-kmp/0.6.0/asyncapi-parser-kmp-0.6.0.module",
+    "group": "io.zenwave360.asyncapi",
+    "module": "asyncapi-parser-kmp",
+    "version": "0.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-jvm-0.6.0.jar",
+          "url": "asyncapi-parser-kmp-jvm-0.6.0.jar",
+          "size": 92224,
+          "sha512": "b8696087d159eb90904078130739d571b98dd5022fd7616a3ba6d589823a044833a42ad5e00df147031ac4c73a30f1039b131d9687976c1970701347820fa3d0",
+          "sha256": "5246130d69870cb4640112c9882d7fb510a35783c8b72ccc01d5978a9a524625",
+          "sha1": "85bac675ac61aea019bffe4de43f1f3eff2ed0df",
+          "md5": "2c5918d46eede007d18e9fb92c8bdf14"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "io.zenwave360.jsonrefparser",
+          "module": "json-schema-ref-parser-kmp",
+          "version": {
+            "requires": "0.9.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-jvm-0.6.0.jar",
+          "url": "asyncapi-parser-kmp-jvm-0.6.0.jar",
+          "size": 92224,
+          "sha512": "b8696087d159eb90904078130739d571b98dd5022fd7616a3ba6d589823a044833a42ad5e00df147031ac4c73a30f1039b131d9687976c1970701347820fa3d0",
+          "sha256": "5246130d69870cb4640112c9882d7fb510a35783c8b72ccc01d5978a9a524625",
+          "sha1": "85bac675ac61aea019bffe4de43f1f3eff2ed0df",
+          "md5": "2c5918d46eede007d18e9fb92c8bdf14"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "asyncapi-parser-kmp-jvm-0.6.0-sources.jar",
+          "url": "asyncapi-parser-kmp-jvm-0.6.0-sources.jar",
+          "size": 15138,
+          "sha512": "22944a7659d9b1291ee7d1d8c2d9ad12bf254120d36ee361925f0e9f648dc1484b76ea40717e6b9f58f083d6563e15a735a7eb6a039e146f224f681c0afaaf34",
+          "sha256": "cf9d6ee5d924044ae669fe1c6f176866636c2224a7d578f1dadeeca0148c201b",
+          "sha1": "bc930b7f4dfd176f92950866052d8a3eb234afa7",
+          "md5": "6dd477e78861e591c438c584f9dabb33"
+        }
+      ]
+    }
+  ]
+}
